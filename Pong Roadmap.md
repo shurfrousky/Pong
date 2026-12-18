@@ -2,28 +2,28 @@
 
 ## Creating Scene/Map
 
-- [ ] Background texture/image  
-- [ ] Implement borders  
-- [ ] Apply physics for borders  
-- [ ] Configure Size of map  
-- [ ] Implement a middle line court divider.  
-- [ ] Configure camera position and perspective
+- [x] ~~Background texture/image~~  
+- [x] ~~Implement borders~~  
+- [x] ~~Apply colliders for borders~~  
+- [x] ~~Configure Size of map~~  
+- [x] ~~Implement a middle line court divider.~~  
+- [x] ~~Configure camera position and perspective~~
 
 ## Creating Pong paddle
 
-- [ ] Create rectangle player&nbsp;  
-- [ ] Create rectangle ai/2nd player&nbsp;  
-- [ ] Implement textures/color on paddles
+- [x] ~~Create rectangle player&nbsp;~~  
+- [x] ~~Create rectangle ai/2nd player&nbsp;~~  
+- [x] ~~Implement textures/color on paddles~~
 
 ## Creating Ball
 
-- [ ] Make Circle object to be ball  
-- [ ] Implement color / texture  
-- [ ] Resize accordingly
+- [x] ~~Make Circle object to be ball~~  
+- [x] ~~Implement color / texture~~  
+- [x] ~~Resize accordingly~~
 
 ## Implement Paddle Player Controls
 
-- [ ] Create controls script for player 1\.  
+- [x] ~~Create controls script for player 1\.~~  
 - [ ] Create controls script for player 2\.
 
 ## Implement Paddle & Ball Physics
@@ -33,12 +33,12 @@
 - [ ] Add physics for Ball  
 - [ ] Adjust physics accordingly to for feel of the game  
 - [ ] Have ball reset when it goes past their scoring zone  
-- [ ] “Serve” the ball (let it start randomly moving towards a player)
+- [ ] “Serve” the ball (let it start randomly moving towards a player
 
 ## Implement Scoring
 
 - [ ] Count score when players or ai makes a ball past the goal  
-- [ ] Game ends when one player reached score of 10\.  
+- [ ] Game ends when one player reaches a score of 10\.  
 - [ ] Display “Game Over” screen, with option to quit or replay
 
 # Complete Game:
