@@ -1844,8 +1844,30 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 9173353940168106432, guid: cf3923a58af4d5f4aa28f66459bbbd6b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1084979943}
   m_SourcePrefab: {fileID: 100100000, guid: cf3923a58af4d5f4aa28f66459bbbd6b, type: 3}
+--- !u!1 &1084979942 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 9173353940168106432, guid: cf3923a58af4d5f4aa28f66459bbbd6b, type: 3}
+  m_PrefabInstance: {fileID: 1084979941}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1084979943
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1084979942}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd0b53cb7a6937c4e9993fe77a322601, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player2Controls
+  speed: 5
+  yLimits: 4.2
 --- !u!1 &1178306687
 GameObject:
   m_ObjectHideFlags: 0
@@ -2908,6 +2930,7 @@ GameObject:
   - component: {fileID: 1923191333}
   - component: {fileID: 1923191336}
   - component: {fileID: 1923191335}
+  - component: {fileID: 1923191337}
   m_Layer: 0
   m_Name: Ball
   m_TagString: Untagged
@@ -2984,7 +3007,7 @@ Transform:
   m_GameObject: {fileID: 1923191332}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.59, y: 4.11, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.35, y: 0.35, z: 0.35}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -3053,6 +3076,19 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.49999997
+--- !u!114 &1923191337
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1923191332}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be712045edc28c84397bbb42f93e86ae, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BallMovement
+  speed: 7
 --- !u!1001 &5395906314135068417
 PrefabInstance:
   m_ObjectHideFlags: 0
